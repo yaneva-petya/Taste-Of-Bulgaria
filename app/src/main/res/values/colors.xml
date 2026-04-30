@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="tradition_red">#8B0000</color>
+    <color name="egg_shell">#F5F5DC</color>
+    <color name="clay_brown">#D2691E</color>
+    <color name="text_primary">#231F20</color>
+    <color name="field_stroke">#BDBDBD</color>
+    <color name="tradition_dark">#231F20</color>
+
+    </resources>
+

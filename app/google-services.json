@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "147095440158",
+    "firebase_url": "https://taste-of-bulgaria-a6c6e-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "taste-of-bulgaria-a6c6e",
+    "storage_bucket": "taste-of-bulgaria-a6c6e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:147095440158:android:ff04d8b8484735ac59d70f",
+        "android_client_info": {
+          "package_name": "com.example.tasteofbulgaria"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBRgCk805zKV2a4wkldwwMY0rmI_Ph-JN0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
